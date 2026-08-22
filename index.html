@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Dexter — From a box to an AI playground</title>
+    <meta
+      name="description"
+      content="Meet Dexter. A little robot with a big idea. Scrollytelling from a box, to a robot, to an AI playground."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <div class="Loader" id="Loader" aria-live="polite">
+      <div class="LoaderInner">
+        <div class="LoaderHex" aria-hidden="true"></div>
+        <p class="LoaderWord">Dexter</p>
+        <div class="LoaderBar" aria-hidden="true">
+          <span class="LoaderFill" id="LoaderFill"></span>
+        </div>
+        <p class="LoaderHint" id="LoaderHint">Waking up</p>
+      </div>
+    </div>
+
+    <div class="ProgressBar" id="ProgressBar" aria-hidden="true"></div>
+
+    <header class="Chrome">
+      <a class="Wordmark" href="#Arrival">Dexter</a>
+      <p class="ChromeTag">From a box → to a robot → to an AI playground</p>
+    </header>
+
+    <nav class="Dots" id="Dots" aria-label="Story chapters"></nav>
+
+    <div class="PinWrap">
+      <div class="Stage" id="Stage" aria-hidden="true">
+        <div class="StageBg"></div>
+        <div class="Glow Glow--orange" id="GlowOrange"></div>
+        <div class="Glow Glow--blue" id="GlowBlue"></div>
+
+        <div class="SceneLayer" data-scene="DexterNavy" data-pos="62% 50%" data-pos-mobile="center 32%">
+          <img src="Images/DexterNavy.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="DexterCloser" data-pos="64% 48%" data-pos-mobile="center 30%">
+          <img src="Images/DexterCloser.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="DexterBlue" data-pos="62% 50%" data-pos-mobile="center 30%">
+          <img src="Images/DexterBlue.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="DexterTeal" data-pos="62% 48%" data-pos-mobile="center 30%">
+          <img src="Images/DexterTeal.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="DexterLavender" data-pos="60% 50%" data-pos-mobile="center 32%">
+          <img src="Images/DexterLavender.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="BoxClosed" data-pos="58% 50%" data-pos-mobile="center 38%">
+          <img src="Images/BoxClosed.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="BoxOpen" data-pos="60% 48%" data-pos-mobile="center 36%">
+          <img src="Images/BoxOpen.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="PartsFloat" data-pos="62% 50%" data-pos-mobile="center 36%">
+          <img src="Images/PartsFloat.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="ChildWatching" data-pos="62% 46%" data-pos-mobile="center 28%">
+          <img src="Images/ChildWatching.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="PlaygroundEmpty" data-pos="55% 50%" data-pos-mobile="center 34%">
+          <img src="Images/PlaygroundEmpty.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="PlaygroundDexter" data-pos="58% 50%" data-pos-mobile="center 34%">
+          <img src="Images/PlaygroundDexter.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="PlaygroundObjects" data-pos="58% 50%" data-pos-mobile="center 34%">
+          <img src="Images/PlaygroundObjects.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="PlaygroundCream" data-pos="58% 50%" data-pos-mobile="center 34%">
+          <img src="Images/PlaygroundCream.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="PlaygroundColors" data-pos="55% 50%" data-pos-mobile="center 34%">
+          <img src="Images/PlaygroundColors.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="HardwareExplode" data-pos="62% 48%" data-pos-mobile="center 32%">
+          <img src="Images/HardwareExplode.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="ChildTablet" data-pos="64% 44%" data-pos-mobile="center 28%">
+          <img src="Images/ChildTablet.png" alt="" />
+        </div>
+        <div class="SceneLayer" data-scene="ParentDesk" data-pos="62% 46%" data-pos-mobile="center 30%">
+          <img src="Images/ParentDesk.png" alt="" />
+        </div>
+        <div class="SceneLayer SceneLayer--unify" data-scene="Classroom" data-pos="72% 48%" data-pos-mobile="center 30%">
+          <img src="Images/Classroom.png" alt="" />
+        </div>
+        <div class="SceneLayer SceneLayer--unify" data-scene="Ecosystem" data-pos="50% 46%" data-pos-mobile="center 32%">
+          <img src="Images/Ecosystem.png" alt="" />
+        </div>
+
+        <div class="Scrim" id="Scrim"></div>
+        <div class="Vignette"></div>
+        <div class="Grain"></div>
+      </div>
+
+      <section
+        class="Chapter"
+        id="Arrival"
+        data-scene="DexterNavy"
+        data-scene-b="DexterCloser"
+        data-scene-split="0.48"
+        data-scrim="center"
+        data-label="Arrival"
+      >
+        <div class="Copy Copy--center">
+          <h1 class="Beat Display IsIn" data-from="0" data-to="0.46">Meet Dexter.</h1>
+          <p class="Beat Lead" data-from="0.14" data-to="0.56">
+            A little robot with a big idea.
+          </p>
+          <p class="Beat Question" data-from="0.5" data-to="1">
+            What if learning AI didn’t start with a screen?
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Kit"
+        data-scene="BoxClosed"
+        data-scene-b="BoxOpen"
+        data-scene-c="PartsFloat"
+        data-scene-split="0.32"
+        data-scene-split-b="0.64"
+        data-scrim="left"
+        data-label="The Kit"
+      >
+        <div class="Copy Copy--left Copy--card">
+          <h2 class="Beat Display Display--warm" data-from="0" data-to="0.72">
+            Everything you need<br />to start exploring.
+          </h2>
+          <ul class="KitList">
+            <li class="Beat" data-from="0.28" data-to="1">Robot</li>
+            <li class="Beat" data-from="0.38" data-to="1">Modules</li>
+            <li class="Beat" data-from="0.48" data-to="1">Sensors</li>
+            <li class="Beat" data-from="0.58" data-to="1">Play Mat</li>
+            <li class="Beat" data-from="0.68" data-to="1">Challenges</li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Meet"
+        data-scene="DexterBlue"
+        data-scene-b="DexterTeal"
+        data-scene-split="0.5"
+        data-scrim="center"
+        data-zoom="1"
+        data-label="Meet Dexter"
+      >
+        <div class="Copy Copy--center">
+          <ul class="SenseList">
+            <li class="Beat Sense" data-from="0" data-to="0.32">
+              <span>Eyes</span>
+              <strong>It sees.</strong>
+            </li>
+            <li class="Beat Sense" data-from="0.28" data-to="0.52">
+              <span>Sensors</span>
+              <strong>It hears.</strong>
+            </li>
+            <li class="Beat Sense" data-from="0.48" data-to="0.72">
+              <span>Motors</span>
+              <strong>It moves.</strong>
+            </li>
+            <li class="Beat Sense" data-from="0.68" data-to="1">
+              <span>Brain</span>
+              <strong>It learns.</strong>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="Chapter Chapter--tall"
+        id="Interact"
+        data-scene="ChildWatching"
+        data-scrim="left"
+        data-label="First Interaction"
+      >
+        <div class="Copy Copy--left Copy--card">
+          <div class="CommandStack">
+            <p class="Beat Command" data-from="0" data-to="0.28">
+              Tell Dexter to move forward.
+            </p>
+            <p class="Beat Command" data-from="0.26" data-to="0.5">
+              Ask Dexter to find something.
+            </p>
+            <p class="Beat Command" data-from="0.48" data-to="0.7">
+              Change what Dexter does.
+            </p>
+          </div>
+          <h2 class="Beat Display Display--warm" data-from="0.68" data-to="1">
+            And suddenly…<br />AI isn’t abstract anymore.
+          </h2>
+        </div>
+      </section>
+
+      <section
+        class="Chapter Chapter--journey"
+        id="Journey"
+        data-scene="PlaygroundEmpty"
+        data-scene-b="PlaygroundDexter"
+        data-scene-c="PlaygroundObjects"
+        data-scene-split="0.32"
+        data-scene-split-b="0.64"
+        data-scrim="bottom"
+        data-label="Learning Journey"
+      >
+        <div class="Copy Copy--journey">
+          <div class="JourneyRail">
+            <div class="JourneyTrack" id="JourneyTrack">
+              <article class="JourneyCard">
+                <p class="JourneyStep">Discover</p>
+                <h3>What is AI?</h3>
+                <p>Dexter and simple objects. Curiosity before code.</p>
+              </article>
+              <article class="JourneyCard">
+                <p class="JourneyStep">Interact</p>
+                <h3>Talk to it. Show it things.</h3>
+                <p>Voice, vision, movement. Watch it respond.</p>
+              </article>
+              <article class="JourneyCard">
+                <p class="JourneyStep">Experiment</p>
+                <h3>What happens if…?</h3>
+                <p>Blocks and challenges appear. Try, fail, try again.</p>
+              </article>
+              <article class="JourneyCard">
+                <p class="JourneyStep">Build</p>
+                <h3>Change it. Teach it.</h3>
+                <p>Modules attach. Dexter becomes what they imagine.</p>
+              </article>
+              <article class="JourneyCard">
+                <p class="JourneyStep">Create</p>
+                <h3>Now you’re building AI.</h3>
+                <p>The environment gets richer. The ideas get bigger.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="Chapter Chapter--tall"
+        id="Hardware"
+        data-scene="HardwareExplode"
+        data-scrim="left"
+        data-label="Hardware"
+      >
+        <div class="Copy Copy--left Copy--card">
+          <ol class="LayerList" id="LayerList">
+            <li>Body</li>
+            <li>Motors</li>
+            <li>Sensors</li>
+            <li>Compute</li>
+            <li>AI</li>
+          </ol>
+          <h2 class="Beat Display" data-from="0.78" data-to="1">
+            Simple on the outside.<br />Powerful underneath.
+          </h2>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Playground"
+        data-scene="PlaygroundCream"
+        data-scene-b="PlaygroundColors"
+        data-scene-split="0.45"
+        data-scrim="bottom"
+        data-label="Playground"
+      >
+        <div class="Copy Copy--bottom">
+          <h2 class="Beat Display" data-from="0" data-to="0.45">
+            Scroll, and you create the playground.
+          </h2>
+          <p class="Beat ColorLine" data-from="0.18" data-to="0.55">
+            Orange. Blue. Cream. Yours.
+          </p>
+          <ul class="ProjectChips">
+            <li class="Beat" data-from="0.22" data-to="1">Follow Me</li>
+            <li class="Beat" data-from="0.34" data-to="1">Avoid the Obstacle</li>
+            <li class="Beat" data-from="0.46" data-to="1">Find the Object</li>
+            <li class="Beat" data-from="0.58" data-to="1">Voice Control</li>
+            <li class="Beat" data-from="0.7" data-to="1">Build Your Own</li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Software"
+        data-scene="ChildTablet"
+        data-scrim="left"
+        data-label="Software"
+      >
+        <div class="Copy Copy--left Copy--card">
+          <ol class="CodeStack">
+            <li class="Beat" data-from="0.08" data-to="1"><span>When</span> I see red</li>
+            <li class="Beat" data-from="0.22" data-to="1"><span>Then</span> move forward</li>
+            <li class="Beat" data-from="0.36" data-to="1"><span>Then</span> turn left</li>
+            <li class="Beat" data-from="0.5" data-to="1"><span>Then</span> say hello</li>
+          </ol>
+          <p class="Beat LinkLine" data-from="0.64" data-to="1">
+            Code → AI → Robot
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Creation"
+        data-scene="PlaygroundColors"
+        data-scrim="center"
+        data-label="Creation"
+      >
+        <div class="Copy Copy--center Copy--cardWide">
+          <p class="PathLine Beat" data-from="0.08" data-to="0.55">
+            Play → Experiment → Understand → Build → Create
+          </p>
+          <h2 class="Beat Display Signature" data-from="0.4" data-to="1">
+            Today, they play with AI.<br />Tomorrow, they build it.
+          </h2>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Parents"
+        data-scene="ParentDesk"
+        data-scrim="left"
+        data-label="Parents"
+      >
+        <div class="Copy Copy--left Copy--card">
+          <ul class="StatList">
+            <li class="Beat" data-from="0.1" data-to="1">Projects completed</li>
+            <li class="Beat" data-from="0.22" data-to="1">Skills explored</li>
+            <li class="Beat" data-from="0.34" data-to="1">Learning progress</li>
+            <li class="Beat" data-from="0.46" data-to="1">Challenges</li>
+            <li class="Beat" data-from="0.58" data-to="1">Time spent</li>
+          </ul>
+          <h2 class="Beat Display Display--warm" data-from="0.55" data-to="1">
+            Designed for curiosity.<br />Built for meaningful learning.
+          </h2>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Schools"
+        data-scene="Classroom"
+        data-scrim="left"
+        data-label="Schools"
+      >
+        <div class="Copy Copy--left Copy--card">
+          <h2 class="Beat Display Display--warm" data-from="0" data-to="0.72">
+            One robot.<br />A classroom full of possibilities.
+          </h2>
+          <p class="Beat PathLine" data-from="0.48" data-to="1">
+            Home → Classroom → Community
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="Chapter"
+        id="Ecosystem"
+        data-scene="Ecosystem"
+        data-scrim="center"
+        data-label="Ecosystem"
+      >
+        <div class="Copy Copy--center Copy--cardWide">
+          <ul class="EcoNodes">
+            <li class="Beat" data-from="0.1" data-to="1">Dexter Robot</li>
+            <li class="Beat" data-from="0.22" data-to="1">Dexter App</li>
+            <li class="Beat" data-from="0.34" data-to="1">Dexter AI</li>
+            <li class="Beat" data-from="0.46" data-to="1">Projects</li>
+            <li class="Beat" data-from="0.58" data-to="1">Community</li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="Chapter Chapter--end"
+        id="Ending"
+        data-scene="DexterLavender"
+        data-scrim="center"
+        data-label="Join"
+      >
+        <div class="Copy Copy--center">
+          <h2 class="Beat Display" data-from="0" data-to="0.4">
+            The future won’t just use AI.
+          </h2>
+          <h2 class="Beat Display Display--orange" data-from="0.32" data-to="0.64">
+            They’ll build it.
+          </h2>
+          <div class="CtaBlock Beat" data-from="0.55" data-to="1">
+            <p class="CtaTitle">Join the Dexter Journey</p>
+            <form class="CtaForm" id="CtaForm">
+              <label class="VisuallyHidden" for="Email">Email</label>
+              <input
+                id="Email"
+                name="Email"
+                type="email"
+                required
+                placeholder="Enter your email"
+                autocomplete="email"
+              />
+              <button type="submit">Get Early Access</button>
+            </form>
+            <p class="CtaThanks" id="CtaThanks" hidden>You’re on the list. Dexter will be in touch.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <p class="ScrollHint" id="ScrollHint">Scroll to wake Dexter</p>
+
+    <script src="Script.js"></script>
+  </body>
+</html>
